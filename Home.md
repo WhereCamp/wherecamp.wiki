@@ -5,7 +5,10 @@ a WhereCamp can take whatever form or schedule that best fits your city or commu
 If you're looking for a typical model - a good balance is:
 
 * a Friday evening 'reception' and Ignite Spatial for lightning talks (see [WhereCampDC Ignite Spatial](http://www.wherecampdc.org/2011/04/friday-ignite-spatial/)). This allows people to start meeting one another, catch up, and get inspired for the actual WhereCamp discussions
-* a Saturday all-day BarCamp, starting about 8:30am, kick-off at 9:30am with a brief intro and open the board for topic submissions. Ideally sessions would start at 10-11, then 11-12, lunch, 1-2, 3-4, 4-5/closing 
+* a Saturday all-day BarCamp, 
+  * starting about 8:30am, 
+  * kick-off at 9:30am with a brief intro and open the board for topic submissions. 
+  * Ideally sessions would start at 10-11, then 11-12, lunch, 1-2, 3-4, 4-5/closing 
 * and finally an after-camp WhereBar at a local pub.
 
 ## Cities
