@@ -19,6 +19,7 @@ If you're looking for a typical model - a good balance is:
 * [WhereCampDetroit](http://detroitwiki.org/WhereCamp)
  * Matt Hampel is from CfA and local in Detroit. We chatted about something May?
  * Di-Ann had been interested in the past.
+ * http://www.fastcompany.com/3007840/creative-conversations/how-young-community-entrepreneurs-rebuilding-detroit
 * [[WhereCampPhilly]]
  * Aaron, I spoke with Robert Cheetham and he is willing to support this. Perhaps June?
 * [[WhereCampDC]]
