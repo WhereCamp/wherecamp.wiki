@@ -13,9 +13,10 @@ If you're looking for a typical model - a good balance is:
 
 ## Cities
 
-* [[WhereCampSoCal]]
- * Rhonda Glennon is heading this up.
- * Considering May 18 at the SimCenter in San Diego
+* [WhereCampSoCal](http://wherecampsocal.org)
+ * Rhonda Glennon [tw: @rmglennon](http://twitter.com/rmglennon) and Jeffrey Johnson [tw: @ortelius](http://twitter.com/ortelius) are the organizers.
+ * Local host is Ming-Tsiang Tsou of SDSU Geography.
+ * Scheduled for July 12-13, 2013 at San Diego State University.
 * [WhereCampDetroit](http://detroitwiki.org/WhereCamp)
  * Matt Hampel is from CfA and local in Detroit. We chatted about something May?
  * Di-Ann had been interested in the past.
