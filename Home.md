@@ -14,9 +14,10 @@ If you're looking for a typical model - a good balance is:
 ## Cities
 
 * [WhereCampSoCal](http://wherecampsocal.org)
- * Rhonda Glennon [tw: @rmglennon](http://twitter.com/rmglennon) and Jeffrey Johnson [tw: @ortelius](http://twitter.com/ortelius) are the organizers.
- * Local host is Ming-Tsiang Tsou of SDSU Geography.
- * Scheduled for July 12-13, 2013 at San Diego State University.
+ * Rhonda Glennon [tw: @rmglennon](http://twitter.com/rmglennon), Jeffrey Johnson [tw: @ortelius](http://twitter.com/ortelius), Alan Glennon [tw: @glennon](http://twitter.com/glennon), and Ming-Hsiang Tsou [tw: @mingtsou](http://twitter.com/mingtsou) were the organizers.
+ * Happened July 12-13, 2013 at San Diego State University. 
+ * Possibly a minimum viable WhereCamp size -- 28 people on Friday afternoon and 20 people on Saturday. Enough participant for organizing plenaries and two concurrent sessions.
+ * On Saturday, we provided breakfast of bagels, juice & coffee, a lunch of pizza, and cookies as an afternoon snack. We brought bottled water, but could have used a bit more. Total food cost for 20 people was $125.
 * [WhereCampDetroit](http://detroitwiki.org/WhereCamp)
  * Matt Hampel is from CfA and local in Detroit. We chatted about something May?
  * Di-Ann had been interested in the past.
