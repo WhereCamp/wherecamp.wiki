@@ -13,6 +13,9 @@ If you're looking for a typical model - a good balance is:
 
 ## Cities
 
+* WhereCamp SF 2014 -- I'm ([tw: @glennon](http://twitter.com/glennon)) thinking about organizing one, but no date is set. The plan will be to start organizing and hold the thing when there's momentum. As it seems to be a common bottleneck, identifying and securing a great venue will be first order of business. I've pinged Ragi B. (of GeoMeetup) and Steve C. (about the possibility of coordinating with OSMPlus).
+
+
 * [WhereCampSoCal](http://wherecampsocal.org)
  * Rhonda Glennon [tw: @rmglennon](http://twitter.com/rmglennon), Jeffrey Johnson [tw: @ortelius](http://twitter.com/ortelius), Alan Glennon [tw: @glennon](http://twitter.com/glennon), and Ming-Hsiang Tsou [tw: @mingtsou](http://twitter.com/mingtsou) were the organizers.
  * Happened July 12-13, 2013 at San Diego State University. 
