@@ -33,3 +33,6 @@ If you're looking for a typical model - a good balance is:
 * [[WhereCampPortland]]
 
 Likely there are other cities (Boston, Tampa, ...) that have hosted and would want to do them again.
+  
+## Guidance  
+Steve Coast's article on unconference planning might be helpful: http://readwrite.com/2010/11/26/how-i-planned-a-successful-unconference-in-6-hours---and-you-can-too
